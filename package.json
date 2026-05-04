@@ -1,0 +1,6 @@
+{
+  "name": "agent-isla-monitor-de-precios-de-criptomo-mormzmwj",
+  "version": "1.0.0",
+  "description": "Proyecto de Isla [Gen13]: monitor de precios de criptomonedas con alertas",
+  "main": "index.js"
+}
